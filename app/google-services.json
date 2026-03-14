@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "454479997875",
+    "project_id": "myofflineapp-cf146",
+    "storage_bucket": "myofflineapp-cf146.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:454479997875:android:7f6c07f09c1c0aee6e79c6",
+        "android_client_info": {
+          "package_name": "com.task.module_4_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg--97B28jzuYh_0Q1_opiGWcZDZNqSRI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
